@@ -1,0 +1,15 @@
+Month,Gender,SUM of Supplementary oxygen,SUM of Ventilatory support,SUM of New covid-19 cases
+October,Male,719,217,6092
+,Female,353,71,6281
+October Total,,1072,288,12373
+November,Male,685,209,6616
+,Female,2593,652,23011
+November Total,,3278,861,29627
+December,Male,860,256,10347
+,Female,835,262,8342
+December Total,,1695,518,18689
+Grand Total,,6045,1667,60689
+,,,,
+The table is filtered to only summarize data in the original table where the new COVID-19 cases exceeded 500,,,,
+,,INSIGHT- Example,,
+"In the entries where the new COVID cases exceeded 500, there were 1695 patients on supplementary oxygen. Of those, 835 were female and 860 were male.",,,,
